@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Currency Converter (Frankfurter API)</title>
+</head>
+<body>
+  <h1>Currency converter</h1>
+
+  <div>
+    <label>
+      Amount:
+      <input id="amount" type="number" step="any" value="1" />
+    </label>
+
+    <label>
+      Base currency:
+      <select id="base">
+        <option value="USD">USD</option>
+        <option value="EUR">EUR</option>
+        <option value="GBP">GBP</option>
+        <option value="JPY">JPY</option>
+        <option value="CAD">CAD</option>
+        <option value="AUD">AUD</option>
+      </select>
+    </label>
+
+    <label>
+      Target currency:
+      <input id="target" type="text" placeholder="e.g. EUR" value="EUR" />
+    </label>
+
+    <button id="convertBtn">Convert</button>
+  </div>
+
+  <p id="ratesAsOf"></p>
+  <p id="result"></p>
+
+  <h2>Rates table</h2>
+  <div id="tableContainer"></div>
+
+<script src="/script.js"></script>
+</body>
+</html>
+
